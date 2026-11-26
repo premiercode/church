@@ -1109,3 +1109,5 @@ html body > main#main:last-of-type { padding-bottom: 0; }
   .marquee__viewport { order: 3; flex: 1 0 100%; padding: 4px 16px 6px; }
   .marquee__track { font-size: 1.375rem; }
 }
+@media (prefers-reduced-motion: reduce) { .marquee__pause { display: none; } }
+@media (max-height: 500px) { .site-header { position: static; } html { scroll-padding-top: 8px; } }

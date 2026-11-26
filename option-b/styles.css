@@ -1169,7 +1169,8 @@ main:focus { outline: none; }
 .give-card { transform: rotate(1deg); }
 
 /* Caveat margin notes under section headings */
-.margin-note {
+.margin-note,
+.section-head > p.margin-note {
   display: inline-block;
   font-size: 1.65rem;
   line-height: 1.1;
@@ -1178,7 +1179,7 @@ main:focus { outline: none; }
   margin: var(--s-1) 0 0 var(--s-2);
 }
 @media (min-width: 960px) {
-  .margin-note::before { content: "\2190\00a0"; font-family: var(--font-body); font-size: 0.8em; }
+  .margin-note::before { content: "\2190\00a0" / ""; font-family: var(--font-body); font-size: 0.8em; }
   .section-head:has(.margin-note) { display: grid; grid-template-columns: auto auto; justify-content: start; align-items: end; column-gap: var(--s-5); max-width: none; }
   .section-head:has(.margin-note) .eyebrow { grid-column: 1 / -1; }
   .section-head .margin-note { margin: 0 0 var(--s-4); }
@@ -1215,3 +1216,4 @@ html body > .sermon-dialog:last-of-type { padding-bottom: 0; }
   html { scroll-padding-top: 10rem; }
 }
 @media (max-height: 500px) { .site-header { position: static; } html { scroll-padding-top: 1rem; } }
+@media (max-width: 359px) { html { scroll-padding-top: 12.5rem; } }
