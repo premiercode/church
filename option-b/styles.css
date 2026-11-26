@@ -1084,3 +1084,12 @@ main:focus { outline: none; }
   .students-copy { padding-inline: var(--s-2); }
   .students-photo img { object-position: 50% 70%; }
 }
+
+/* Option switcher side effect (002 req 12): its style pads every `body > :last-of-type` element,
+   not only the footer. Restore the intended bottom padding on the other body children. */
+html body > .skip-link:last-of-type { padding-bottom: var(--s-3); }
+html body > .preview-bar:last-of-type { padding-bottom: var(--s-2); }
+html body > .site-header:last-of-type,
+html body > main#main:last-of-type,
+html body > .sr-defs:last-of-type,
+html body > .sermon-dialog:last-of-type { padding-bottom: 0; }

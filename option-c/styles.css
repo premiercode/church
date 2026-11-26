@@ -1080,3 +1080,10 @@ button, input, select, textarea { font: inherit; color: inherit; }
 @media (forced-colors: active) {
   .btn, .tag, .check { border: 1px solid ButtonText; }
 }
+
+/* Option switcher side effect (002 req 12): its style pads every `body > :last-of-type` element,
+   not only the footer. Restore the intended bottom padding on the other body children. */
+html body > .skip:last-of-type { padding-bottom: 12px; }
+html body > .preview-bar:last-of-type { padding-bottom: 8px; }
+html body > .site-header:last-of-type,
+html body > main#main:last-of-type { padding-bottom: 0; }

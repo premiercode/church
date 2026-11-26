@@ -1179,3 +1179,10 @@
     }
   }
 }
+
+/* Option switcher side effect (002 req 12): its style pads every `body > :last-of-type` element,
+   not only the footer. Restore the intended bottom padding on the other body children. */
+html body > .skip-link:last-of-type { padding-bottom: 0.75rem; }
+html body > .preview-bar:last-of-type { padding-bottom: 0.55rem; }
+html body > .site-header:last-of-type,
+html body > main#main:last-of-type { padding-bottom: 0; }
