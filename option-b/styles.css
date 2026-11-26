@@ -1200,6 +1200,9 @@ main:focus { outline: none; }
 /* B4: sermon photo is the quilt flat lay; keep a Bible in view */
 .sermon-media img { object-position: 30% 85%; }
 
+/* B10: hero snapshot is the redbud branch; keep the densest cluster in frame */
+.hero-snap img { object-position: 52% 40%; }
+
 /* Option switcher side effect (002 req 12): its style pads every `body > :last-of-type` element,
    not only the footer. Restore the intended bottom padding on the other body children. */
 html body > .skip-link:last-of-type { padding-bottom: var(--s-3); }

@@ -4,10 +4,13 @@
 
   var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
 
-  /* ---------- Hero loop: play only when motion is allowed, with a pause toggle ---------- */
+  /* ---------- Hero loop ----------
+     Plays only when motion is allowed, with a pause toggle. On screens 1920px and wider the 1280px
+     source turns soft, so the settled poster stays as a still and the toggle is hidden. */
   var video = document.querySelector('.hero__video');
   var toggle = document.querySelector('.hero__toggle');
   var label = toggle && toggle.querySelector('.hero__toggle-label');
+  var wide = window.matchMedia('(min-width: 1920px)');
   var userPaused = false;
 
   function setToggle(paused) {
@@ -17,20 +20,31 @@
   }
 
   function tryPlay() {
-    if (!video || userPaused || reduceMotion.matches) return;
+    if (!video || userPaused || reduceMotion.matches || wide.matches) return;
     var p = video.play();
     if (p && p.catch) p.catch(function () { setToggle(true); });
   }
 
-  if (video && toggle) {
-    toggle.hidden = false;
-    if (reduceMotion.matches) {
-      userPaused = true;
-      setToggle(true);
+  function applyMode() {
+    if (wide.matches) {
+      toggle.hidden = true;
+      if (!video.paused || video.currentTime > 0) { video.pause(); video.load(); } /* back to the poster */
     } else {
-      setToggle(false);
+      toggle.hidden = false;
+      setToggle(userPaused);
       tryPlay();
     }
+  }
+
+  function onChange(mq, fn) {
+    if (mq.addEventListener) mq.addEventListener('change', fn);
+    else if (mq.addListener) mq.addListener(fn);
+  }
+
+  if (video && toggle) {
+    if (reduceMotion.matches) userPaused = true;
+    applyMode();
+    onChange(wide, applyMode);
 
     toggle.addEventListener('click', function () {
       if (video.paused) {
@@ -45,7 +59,7 @@
       }
     });
 
-    reduceMotion.addEventListener && reduceMotion.addEventListener('change', function (e) {
+    onChange(reduceMotion, function (e) {
       if (e.matches) { userPaused = true; video.pause(); setToggle(true); }
     });
 

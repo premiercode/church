@@ -1098,8 +1098,8 @@ html body > main#main:last-of-type { padding-bottom: 0; }
 /* Review round 1 */
 .field .check { padding: 8px 16px 8px 12px; }               /* C3 */
 .crop.duotone { background: var(--accent); }                /* C5 */
-.crop.duotone img { filter: grayscale(1) contrast(1.2) brightness(0.98); }
-.connect .pos-serve { object-position: 30% 30%; }           /* C11 */
+.kids .crop.duotone img { filter: grayscale(1) contrast(1.7) brightness(0.72); }  /* C12 */
+.connect .pos-serve { object-position: 20% 0; transform: scale(1.4); transform-origin: 20% 0; }           /* C11 */
 @media (max-width: 999px) {
   .hero__photo { order: 9; }                                /* C8 */
 }
