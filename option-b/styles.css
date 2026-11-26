@@ -821,7 +821,7 @@ main:focus { outline: none; }
   content: "";
   position: absolute;
   inset: 0;
-  background: linear-gradient(180deg, rgb(46 42 36 / 0.1) 0%, rgb(46 42 36 / 0.55) 45%, rgb(46 42 36 / 0.82) 100%);
+  background: linear-gradient(180deg, rgb(46 42 36 / 0.35) 0%, rgb(46 42 36 / 0.62) 40%, rgb(46 42 36 / 0.85) 100%);
 }
 .visit-banner-copy {
   position: relative;
@@ -866,15 +866,16 @@ main:focus { outline: none; }
   font: inherit;
   color: var(--ink);
   background: #FFFEFB;
-  border: 2px solid #CDBFA5;
+  border: 2px solid #8C7B5F;
   border-radius: var(--radius-sm);
   transition: border-color 160ms var(--ease), box-shadow 160ms var(--ease);
 }
-.field input:hover { border-color: #A8987C; }
+.field input:hover { border-color: var(--ink-soft); }
 .field input:focus-visible {
-  outline: none;
-  border-color: var(--olive);
-  box-shadow: 0 0 0 4px rgb(91 104 54 / 0.25);
+  outline: 3px solid var(--olive-dark);
+  outline-offset: 2px;
+  border-color: var(--olive-dark);
+  box-shadow: none;
 }
 .chips { display: flex; flex-wrap: wrap; gap: var(--s-2); }
 .field .chip {
@@ -1093,3 +1094,11 @@ html body > .site-header:last-of-type,
 html body > main#main:last-of-type,
 html body > .sr-defs:last-of-type,
 html body > .sermon-dialog:last-of-type { padding-bottom: 0; }
+
+/* Accessibility fixes (003 req 5) */
+@media (max-width: 959px) {
+  /* Wrap the nav instead of a hidden-scrollbar sideways scroller (1.4.10). */
+  .site-nav ul { flex-wrap: wrap; overflow-x: visible; row-gap: 0; }
+  html { scroll-padding-top: 10rem; }
+}
+@media (max-height: 500px) { .site-header { position: static; } html { scroll-padding-top: 1rem; } }
