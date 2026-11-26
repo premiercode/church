@@ -93,7 +93,9 @@
   var player = dialog && dialog.querySelector('[data-player]');
 
   if (dialog && opener && typeof dialog.showModal === 'function') {
-    opener.addEventListener('click', function () {
+    opener.setAttribute('aria-haspopup', 'dialog');
+    opener.addEventListener('click', function (e) {
+      e.preventDefault();
       var v = document.createElement('video');
       v.src = '../assets/video/worship-loop-blue.mp4';
       v.poster = '../assets/video/worship-loop-blue-poster.webp';
@@ -123,8 +125,6 @@
       var inside = e.clientX >= r.left && e.clientX <= r.right && e.clientY >= r.top && e.clientY <= r.bottom;
       if (!inside) dialog.close();
     });
-  } else if (opener) {
-    opener.hidden = true;
   }
 
   /* ---------- Visit form: preview only ---------- */

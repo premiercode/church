@@ -134,8 +134,9 @@ button, input, select, textarea { font: inherit; color: inherit; }
   background: var(--accent);
   border-radius: 50%;
 }
-.nav { display: none; }
-.nav ul { display: flex; gap: 4px; }
+.site-header__inner { flex-wrap: wrap; column-gap: 16px; row-gap: 0; }
+.nav { order: 3; flex: 1 0 100%; border-top: 1px solid var(--rule); }
+.nav ul { display: flex; flex-wrap: wrap; gap: 0 2px; }
 .nav a {
   display: inline-flex;
   align-items: center;
@@ -161,8 +162,15 @@ button, input, select, textarea { font: inherit; color: inherit; }
 @media (max-width: 459px) {
   .wordmark { font-size: 0.9375rem; max-width: 9.5em; }
 }
+@media (max-width: 999px) {
+  html { scroll-padding-top: 150px; }
+  .nav ul { gap: 0; margin-inline: -6px; }
+  .nav a { min-height: 40px; padding: 0 6px; font-size: 0.875rem; }
+  .nav a::after { left: 6px; right: 6px; bottom: 8px; }
+}
 @media (min-width: 1000px) {
-  .nav { display: block; }
+  .site-header__inner { flex-wrap: nowrap; }
+  .nav { order: 0; flex: 0 1 auto; border-top: 0; margin-inline: auto; }
   .wordmark { margin-right: 0; font-size: 1.0625rem; }
   .nav { margin-inline: auto; }
 }
@@ -596,7 +604,8 @@ button, input, select, textarea { font: inherit; color: inherit; }
 @media (min-width: 1000px) {
   .kids { grid-template-columns: repeat(12, 1fr); column-gap: var(--gap); }
   .kids__safety { grid-column: 2 / 8; }
-  .kids__students { grid-column: 9 / 13; }
+  .kids__students { grid-column: 9 / 13; container-type: inline-size; }
+  .students__when { font-size: 17cqi; }
 }
 
 /* ---------- 03 Sermons: album covers ---------- */
@@ -686,29 +695,6 @@ button, input, select, textarea { font: inherit; color: inherit; }
   max-width: 7ch;
 }
 
-/* Every week */
-.cover--online { background: var(--paper); color: var(--ink); border: 2px solid var(--ink); box-shadow: none; }
-.cover--online .cover__top { color: var(--gray); }
-.cover__every {
-  font-weight: 900;
-  font-size: clamp(3.5rem, 11vw, 6.5rem);
-  line-height: 0.85;
-  letter-spacing: -0.06em;
-}
-.cover__every::first-line { color: var(--ink); }
-.cover--online .cover__art::after {
-  content: "";
-  position: absolute;
-  right: clamp(16px, 4%, 32px);
-  top: 50%;
-  width: 32%;
-  aspect-ratio: 1;
-  border-radius: 50%;
-  border: 2px solid var(--ink);
-  background: radial-gradient(circle, var(--accent) 0 18%, transparent 19%);
-  transform: translateY(-60%);
-}
-
 .cover-card__meta { display: grid; gap: 6px; justify-items: start; }
 .cover-card__title { font-size: clamp(1.5rem, 2.4vw, 2rem); font-weight: 800; letter-spacing: -0.03em; line-height: 1.05; }
 .cover-card__meta p:not(.eyebrow) { color: var(--gray); max-width: 30rem; }
@@ -720,9 +706,8 @@ button, input, select, textarea { font: inherit; color: inherit; }
   border-bottom: 7px solid transparent;
 }
 
-@media (min-width: 700px) {
-  .covers { grid-template-columns: 1fr 1fr; }
-  .cover-card--series { grid-column: 1 / -1; }
+@media (min-width: 700px) and (max-width: 999px) {
+  .cover-card--latest { grid-template-columns: 1fr 1fr; column-gap: var(--gap); align-items: end; }
 }
 @media (min-width: 1000px) {
   .covers {
@@ -731,12 +716,9 @@ button, input, select, textarea { font: inherit; color: inherit; }
     align-items: start;
   }
   .cover-card--series { grid-column: 1 / 7; }
-  .cover-card--latest { grid-column: 7 / 10; }
-  .cover-card--online { grid-column: 10 / 13; }
-  .cover-card--latest, .cover-card--online { margin-top: clamp(4rem, 10vw, 9rem); }
+  .cover-card--latest { grid-column: 8 / 13; margin-top: clamp(4rem, 10vw, 9rem); }
   .cover__words { font-size: clamp(5rem, 9.5vw, 11rem); }
-  .cover__title { font-size: clamp(1.75rem, 2.6vw, 2.75rem); }
-  .cover__every { font-size: clamp(2.75rem, 4.4vw, 4.75rem); }
+  .cover__title { font-size: clamp(2.25rem, 4vw, 4.25rem); }
 }
 @media (min-width: 2200px) {
   .cover__words { font-size: 12rem; }
@@ -864,7 +846,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
   gap: 10px;
 }
 .verse p { font-size: clamp(1.125rem, 1.6vw, 1.375rem); line-height: 1.4; font-style: italic; }
-.verse footer { font-size: 0.75rem; }
+.verse .verse__ref { font-size: 0.75rem; font-style: normal; line-height: 1.4; margin: 0; }
 @media (min-width: 1000px) {
   .believe { grid-template-columns: repeat(12, 1fr); column-gap: var(--gap); }
   .believe > * { grid-column: 2 / 13; }
@@ -1103,4 +1085,27 @@ html body > main#main:last-of-type { padding-bottom: 0; }
   /* If main.js never runs, reveal content after 2.5s anyway. */
   .js .reveal:not(.is-in) { animation: reveal-failsafe 0s 2.5s forwards; }
   @keyframes reveal-failsafe { to { opacity: 1; transform: none; } }
+}
+
+/* Hero: visible on first paint; a CSS-only rise that never hides the text (review C4). */
+@media (prefers-reduced-motion: no-preference) {
+  .hero__kicker, .hero__times, .hero__place { animation: hero-rise .8s cubic-bezier(.2,.7,.2,1) both; }
+  .hero__times { animation-delay: .06s; }
+  .hero__place { animation-delay: .12s; }
+  @keyframes hero-rise { from { transform: translateY(0.18em); } }
+}
+
+/* Review round 1 */
+.field .check { padding: 8px 16px 8px 12px; }               /* C3 */
+.crop.duotone { background: var(--accent); }                /* C5 */
+.crop.duotone img { filter: grayscale(1) contrast(1.2) brightness(0.98); }
+.connect .pos-serve { object-position: 30% 30%; }           /* C11 */
+@media (max-width: 999px) {
+  .hero__photo { order: 9; }                                /* C8 */
+}
+@media (prefers-reduced-motion: reduce) and (max-width: 699px) {
+  .marquee { flex-wrap: wrap; }
+  .marquee__label { padding-block: 10px; }
+  .marquee__viewport { order: 3; flex: 1 0 100%; padding: 4px 16px 6px; }
+  .marquee__track { font-size: 1.375rem; }
 }
