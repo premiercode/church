@@ -5,35 +5,26 @@
   var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
 
   /* ---------- Hero loop ----------
-     Plays only when motion is allowed, with a pause toggle. On screens 1920px and wider the 1280px
-     source turns soft, so the settled poster stays as a still and the toggle is hidden. */
+     Plays only when motion is allowed, with a pause toggle at every width. From 1920px the CSS
+     frames the film at 1600px wide inside a dusk sky, so the 1280px source never stretches far.
+     Pausing also stops the slow push-in on the film (the .is-paused class). */
+  var hero = document.querySelector('.hero');
   var video = document.querySelector('.hero__video');
   var toggle = document.querySelector('.hero__toggle');
   var label = toggle && toggle.querySelector('.hero__toggle-label');
-  var wide = window.matchMedia('(min-width: 1920px)');
   var userPaused = false;
 
   function setToggle(paused) {
     if (!toggle) return;
     toggle.setAttribute('aria-pressed', paused ? 'true' : 'false');
     label.textContent = paused ? 'Play background video' : 'Pause background video';
+    if (hero) hero.classList.toggle('is-paused', paused);
   }
 
   function tryPlay() {
-    if (!video || userPaused || reduceMotion.matches || wide.matches) return;
+    if (!video || userPaused || reduceMotion.matches) return;
     var p = video.play();
     if (p && p.catch) p.catch(function () { setToggle(true); });
-  }
-
-  function applyMode() {
-    if (wide.matches) {
-      toggle.hidden = true;
-      if (!video.paused || video.currentTime > 0) { video.pause(); video.load(); } /* back to the poster */
-    } else {
-      toggle.hidden = false;
-      setToggle(userPaused);
-      tryPlay();
-    }
   }
 
   function onChange(mq, fn) {
@@ -43,8 +34,9 @@
 
   if (video && toggle) {
     if (reduceMotion.matches) userPaused = true;
-    applyMode();
-    onChange(wide, applyMode);
+    toggle.hidden = false;
+    setToggle(userPaused);
+    tryPlay();
 
     toggle.addEventListener('click', function () {
       if (video.paused) {
@@ -82,11 +74,8 @@
     onScroll();
   }
 
-  /* ---------- Scroll reveals ---------- */
-  var revealables = document.querySelectorAll('[data-reveal], [data-stagger], .band');
-  document.querySelectorAll('[data-stagger]').forEach(function (group) {
-    Array.prototype.forEach.call(group.children, function (child, i) { child.style.setProperty('--i', i); });
-  });
+  /* ---------- Photo bands scale in as they arrive (the only scroll motion) ---------- */
+  var revealables = document.querySelectorAll('.band');
   if ('IntersectionObserver' in window && !reduceMotion.matches) {
     var io = new IntersectionObserver(function (entries) {
       entries.forEach(function (entry) {

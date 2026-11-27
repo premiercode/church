@@ -1,9 +1,11 @@
 <!--
   PITCH NOTE, Option C "Modern minimal": a black-and-white editorial poster system with one redbud
   magenta accent, where Sunday times and "Rockwall, TX" are the headline and the sermon series is
-  designed like an album cover.
-  Look first at: the hero (times set like a gig poster, one magenta button), then the "Come and See"
-  and "Room at the Table" covers in section 03, then the plain-spoken kids check-in steps in 02.
+  designed like an album cover. One type rule runs through the page: times are set narrow (Archivo
+  condensed), places are set wide (Archivo expanded).
+  Look first at: the hero (narrow times over a wide place line, one magenta button), then the
+  "Come and See" and "Room at the Table" covers in the sermons section, then the plain-spoken kids
+  check-in list in the kids section.
 -->
 <!doctype html>
 <html lang="en">
@@ -13,10 +15,10 @@
   <meta name="robots" content="noindex, nofollow">
   <title>Redbud Community Church | Sundays in Rockwall, TX</title>
   <meta name="description" content="Redbud Community Church in Rockwall, TX. Sundays at 9:00 and 10:45 AM. See what to expect, how kids check-in works, and plan your first visit. Design preview of a fictional church.">
-  <meta name="theme-color" content="#0B0B0B">
+  <meta name="theme-color" content="#150D11">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=IBM+Plex+Mono:wght@400;500&display=swap">
   <link rel="stylesheet" href="styles.css">
   <script>document.documentElement.classList.add('js');</script>
 </head>
@@ -59,15 +61,14 @@
 
         <!-- PLACEHOLDER: service times (Sample) and city. Street address supplied by the church. -->
         <h1 class="hero__title" id="hero-title">
-          <span class="hero__kicker">Sundays</span>
+          <span class="hero__kicker">Sundays <span class="tag tag--accent hero__sample">Sample times</span></span>
           <span class="hero__times">
-            <span class="hero__time">9:00</span>
+            <span class="hero__time">9<span class="colon">:</span>00</span>
             <span class="hero__and">and</span>
-            <span class="hero__time">10:45<span class="hero__am">AM</span></span>
+            <span class="hero__time">10<span class="colon">:</span>45<span class="hero__am">AM</span></span>
           </span>
           <span class="hero__place">Rockwall, TX</span>
         </h1>
-        <p class="tag tag--accent hero__sample">Sample times</p>
 
         <figure class="hero__photo duotone">
           <img
@@ -102,46 +103,40 @@
       <label class="marquee__pause mono"><input type="checkbox" data-marquee-pause> Pause</label>
     </div>
 
-    <!-- ============ 01 WHAT TO EXPECT ============ -->
+    <!-- ============ WHAT TO EXPECT ============ -->
     <section class="band sec" id="expect" aria-labelledby="expect-title">
       <div class="wrap">
         <header class="sec__head">
-          <p class="sec__num mono" aria-hidden="true">01</p>
-          <p class="eyebrow mono">Your first Sunday</p>
           <h2 class="sec__title reveal" id="expect-title">What to expect</h2>
+          <p class="sec__aside"><span class="fact">Sundays, about 70 minutes</span></p>
           <p class="sec__intro">Five things to know before your first Sunday. <span class="tag">Sample</span></p>
         </header>
 
         <div class="expect">
-          <ol class="expect__list">
+          <ul class="expect__list">
             <li class="expect__item">
-              <span class="expect__n mono" aria-hidden="true">01</span>
               <h3>Parking</h3>
               <p>First-time guest parking is near the main entrance, and a greeter will point the way.</p>
             </li>
             <li class="expect__item">
-              <span class="expect__n mono" aria-hidden="true">02</span>
               <h3>Coffee</h3>
               <p>Free coffee in the lobby before and after the service.</p>
             </li>
             <li class="expect__item">
-              <span class="expect__n mono" aria-hidden="true">03</span>
               <h3>What to wear</h3>
               <p>Come as you are. Jeans are normal.</p>
             </li>
             <li class="expect__item">
-              <span class="expect__n mono" aria-hidden="true">04</span>
               <h3>About 70 minutes</h3>
               <p>Music, a message, and time to greet people.</p>
             </li>
             <li class="expect__item">
-              <span class="expect__n mono" aria-hidden="true">05</span>
               <h3>Kids check-in</h3>
               <p>Arrive about 15 minutes early to check kids in the first time.</p>
             </li>
-          </ol>
+          </ul>
 
-          <aside class="expect__side">
+          <aside class="expect__side" aria-label="Also good to know">
             <figure class="crop crop--tall mono-photo">
               <img
                 src="../assets/img/coffee-cup-pastries-lobby-01-640.webp"
@@ -150,7 +145,6 @@
                 width="640" height="427" loading="lazy"
                 alt="A paper coffee cup and a plate of croissants on a wooden table">
             </figure>
-            <p class="expect__big" aria-hidden="true"><span>~70</span><small>min</small></p>
             <ul class="facts">
               <li>Wheelchair-accessible entrance and seating.</li>
               <li>Can't make it? Sermons are online every week.</li>
@@ -160,13 +154,12 @@
       </div>
     </section>
 
-    <!-- ============ 02 KIDS AND STUDENTS ============ -->
+    <!-- ============ KIDS AND STUDENTS ============ -->
     <section class="band band--dark sec" id="kids" aria-labelledby="kids-title">
       <div class="wrap">
         <header class="sec__head">
-          <p class="sec__num mono" aria-hidden="true">02</p>
-          <p class="eyebrow mono">Nursery through high school</p>
           <h2 class="sec__title reveal" id="kids-title">Kids and students</h2>
+          <p class="sec__aside"><span class="fact">First time? Arrive about 15 min early</span></p>
           <p class="sec__intro">Here is exactly what happens with your kids, from the door to pickup. <span class="tag tag--dark">Sample</span></p>
         </header>
 
@@ -188,12 +181,12 @@
         <div class="kids">
           <div class="kids__safety">
             <h3 class="kids__h">How check-in works</h3>
-            <ol class="steps">
+            <ul class="checkin">
               <li><strong>Matching tags.</strong> Each child gets a name tag with a matching parent pickup tag. Kids are released only to the adult holding it.</li>
               <li><strong>Background checks.</strong> Every kids volunteer has a background check and serves on a team before working with children.</li>
               <li><strong>Two adults per room.</strong> At least two screened adults are in every kids room.</li>
               <li><strong>Allergies and needs.</strong> Allergies and special needs are noted at check-in.</li>
-            </ol>
+            </ul>
           </div>
 
           <div class="kids__students">
@@ -206,9 +199,9 @@
                 alt="A sunny classroom table with a tin of crayons and colorful paintings">
             </figure>
             <div class="students">
-              <p class="eyebrow mono">Students, middle and high school</p>
+              <h3 class="students__h">Students <span>Middle and high school</span></h3>
               <!-- PLACEHOLDER: student ministry night and time (Sample) -->
-              <p class="students__when"><span>Wednesdays</span> <span class="accent-dark">6:30 PM</span></p>
+              <p class="students__when"><span>Wednesdays</span> <span class="accent-dark">6<span class="colon">:</span>30 PM</span></p>
               <p class="tag tag--dark">Sample</p>
             </div>
           </div>
@@ -216,13 +209,12 @@
       </div>
     </section>
 
-    <!-- ============ 03 SERMONS ============ -->
+    <!-- ============ SERMONS ============ -->
     <section class="band sec" id="sermons" aria-labelledby="sermons-title">
       <div class="wrap">
         <header class="sec__head">
-          <p class="sec__num mono" aria-hidden="true">03</p>
-          <p class="eyebrow mono">Sermons, online every week</p>
           <h2 class="sec__title reveal" id="sermons-title">Now playing</h2>
+          <p class="sec__aside"><span class="fact">Sermons online every week</span></p>
           <p class="sec__intro">The current series and the latest message. <span class="tag">Sample</span></p>
         </header>
 
@@ -247,7 +239,7 @@
               </div>
             </div>
             <div class="cover-card__meta">
-              <p class="eyebrow mono">Current series</p>
+              <p class="cover-card__kind">Current series</p>
               <h3 class="cover-card__title">Come and See</h3>
               <p>Four weeks in the Gospel of John.</p>
             </div>
@@ -266,7 +258,7 @@
               </div>
             </div>
             <div class="cover-card__meta">
-              <p class="eyebrow mono">Latest sermon</p>
+              <p class="cover-card__kind">Latest sermon</p>
               <h3 class="cover-card__title">Room at the Table</h3>
               <p>Pastor Nathan Hollis, from Romans 15:7. About 35 minutes.</p>
               <a class="btn btn--ink" href="../assets/video/worship-loop-blue.mp4" data-sermon-open>
@@ -282,7 +274,7 @@
     <dialog class="sermon-dialog" id="sermon-dialog" aria-labelledby="sermon-dialog-title">
       <div class="sermon-dialog__bar">
         <div>
-          <p class="eyebrow mono">Latest sermon <span class="tag tag--accent">Sample video</span></p>
+          <p class="sermon-dialog__kind">Latest sermon <span class="tag tag--accent">Sample video</span></p>
           <h2 class="sermon-dialog__title" id="sermon-dialog-title">Room at the Table</h2>
         </div>
         <button class="close" type="button" data-sermon-close aria-label="Close video">
@@ -293,19 +285,18 @@
       <p class="sermon-dialog__note">Sample video: a stock clip with no sermon audio. Pastor Nathan Hollis, from Romans 15:7.</p>
     </dialog>
 
-    <!-- ============ 04 EVENTS ============ -->
+    <!-- ============ EVENTS ============ -->
     <section class="band sec sec--tight" id="events" aria-labelledby="events-title">
       <div class="wrap">
-        <header class="sec__head">
-          <p class="sec__num mono" aria-hidden="true">04</p>
-          <p class="eyebrow mono">December and January</p>
-          <h2 class="sec__title reveal" id="events-title">Upcoming events</h2>
+        <header class="sec__head sec__head--row">
+          <h2 class="sec__title sec__title--m reveal" id="events-title">Upcoming events</h2>
+          <p class="sec__aside"><span class="fact">Dec 2 &ndash; Jan 10</span></p>
         </header>
 
         <!-- PLACEHOLDER: events, dates and times (Sample) -->
         <ol class="events">
           <li class="event">
-            <p class="event__date"><span class="event__day mono">Wed</span><span class="event__num">02</span><span class="event__mon mono">Dec 2026</span></p>
+            <p class="event__date"><span class="event__day mono">Wed</span><span class="event__num">2</span><span class="event__mon mono">Dec 2026</span></p>
             <div class="event__body">
               <h3>Advent Family Night</h3>
               <p class="event__time mono">Wed, Dec 2, 2026 · 6:30 PM</p>
@@ -341,13 +332,12 @@
       </div>
     </section>
 
-    <!-- ============ 05 GET CONNECTED ============ -->
+    <!-- ============ GET CONNECTED ============ -->
     <section class="band sec" id="connect" aria-labelledby="connect-title">
       <div class="wrap">
-        <header class="sec__head">
-          <p class="sec__num mono" aria-hidden="true">05</p>
-          <p class="eyebrow mono">After Sunday</p>
-          <h2 class="sec__title reveal" id="connect-title">Get connected</h2>
+        <header class="sec__head sec__head--row">
+          <h2 class="sec__title sec__title--m reveal" id="connect-title">Get connected</h2>
+          <p class="sec__aside"><span class="fact">Groups meet in homes, usually weekly</span></p>
           <p class="sec__intro">Two easy ways to know people and be known. <span class="tag">Sample</span></p>
         </header>
 
@@ -361,7 +351,6 @@
                 width="426" height="639" loading="lazy"
                 alt="Hands reaching for shared dishes around a dinner table">
             </figure>
-            <p class="connect__label mono">A</p>
             <h3>Small groups</h3>
             <p>A handful of people who meet in homes, usually weekly, to talk, pray and study together. Groups meet across the service-area cities.</p>
           </article>
@@ -374,7 +363,6 @@
                 width="640" height="427" loading="lazy" class="pos-serve"
                 alt="Gloved hands packing food items into a donation box">
             </figure>
-            <p class="connect__label mono">B</p>
             <h3>Serve teams</h3>
             <p>The volunteers who make Sunday happen: greeting, kids, coffee, parking, music and tech. Plus local outreach such as Serve Saturday.</p>
             <ul class="chips" aria-label="Serve team areas">
@@ -385,13 +373,11 @@
       </div>
     </section>
 
-    <!-- ============ 06 WHAT WE BELIEVE + 07 GIVE ============ -->
+    <!-- ============ WHAT WE BELIEVE + GIVE ============ -->
     <section class="band band--accent sec" id="believe" aria-labelledby="believe-title">
       <div class="wrap">
-        <header class="sec__head">
-          <p class="sec__num mono" aria-hidden="true">06</p>
-          <p class="eyebrow mono">In a sentence</p>
-          <h2 class="sec__title reveal" id="believe-title">What we believe</h2>
+        <header class="sec__head sec__head--label">
+          <h2 class="sec__title sec__title--s reveal" id="believe-title">What we believe</h2>
         </header>
 
         <div class="believe">
@@ -410,7 +396,6 @@
 
     <section class="band sec sec--tight" id="give" aria-labelledby="give-title">
       <div class="wrap give">
-        <p class="sec__num mono" aria-hidden="true">07</p>
         <h2 class="sec__title give__title" id="give-title">Give</h2>
         <p class="give__line">Giving supports the church's ministries and local outreach. Guests are never expected to give.</p>
         <button class="btn btn--outline" type="button" aria-describedby="give-note">Preview only</button>
@@ -418,14 +403,12 @@
       </div>
     </section>
 
-    <!-- ============ 08 LEADERSHIP ============ -->
+    <!-- ============ LEADERSHIP ============ -->
     <section class="band band--dark sec" id="leaders" aria-labelledby="leaders-title">
       <div class="wrap">
-        <header class="sec__head">
-          <p class="sec__num mono" aria-hidden="true">08</p>
-          <p class="eyebrow mono">The people you'll meet</p>
-          <h2 class="sec__title reveal" id="leaders-title">Leadership</h2>
-          <p class="sec__intro"><span class="tag tag--dark">Sample names</span></p>
+        <header class="sec__head sec__head--row">
+          <h2 class="sec__title sec__title--m reveal" id="leaders-title">Leadership</h2>
+          <p class="sec__aside"><span class="tag tag--dark">Sample names</span></p>
         </header>
 
         <!-- PLACEHOLDER: leadership names and roles (Sample names) -->
@@ -438,13 +421,12 @@
       </div>
     </section>
 
-    <!-- ============ 09 PLAN YOUR VISIT ============ -->
+    <!-- ============ PLAN YOUR VISIT ============ -->
     <section class="band sec visit-sec" id="visit" aria-labelledby="visit-title">
       <div class="wrap">
         <header class="sec__head">
-          <p class="sec__num mono" aria-hidden="true">09</p>
-          <p class="eyebrow mono">See you Sunday</p>
           <h2 class="sec__title reveal" id="visit-title">Plan your visit</h2>
+          <p class="sec__aside"><span class="fact">Sundays 9:00 and 10:45 AM</span></p>
           <p class="sec__intro">Tell us when you're coming and we'll meet you at the welcome desk. <span class="tag">Sample</span></p>
         </header>
 

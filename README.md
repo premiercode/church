@@ -11,8 +11,8 @@ the Dallas–Fort Worth area. Every name, time, event and contact detail on thes
 
 | Option | Concept | Link |
 |---|---|---|
-| Option A | **Gather.** Cinematic worship-atmosphere video, warm dusk tones and a big welcoming headline. | https://church.premiercodeinc.com/option-a/ |
-| Option B | **Front porch.** Neighborly and warm, with cream, terracotta and olive, hand-drawn accents and Plan your visit at the center. | https://church.premiercodeinc.com/option-b/ |
+| Option A | **Gather.** Cinematic worship-atmosphere video framed in warm earth-dusk tones, light afterglow sections and a big welcoming headline. | https://church.premiercodeinc.com/option-a/ |
+| Option B | **Front porch.** Neighborly and warm, with a haint-blue porch-ceiling palette, redbud and porch green, slab headings, a few hand-drawn touches and Plan your visit at the center. | https://church.premiercodeinc.com/option-b/ |
 | Option C | **Modern minimal.** Black and white with one redbud magenta accent, a bold type grid and sermon art treated like album covers. | https://church.premiercodeinc.com/option-c/ |
 
 Switch between them with the Option A / B / C control at the bottom-left of every page. Photo and

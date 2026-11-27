@@ -1,8 +1,9 @@
 <!--
   PITCH NOTE (Option B, "Front porch"): a warm, neighborly homepage that reads like a handwritten
   invitation from the family next door, with Plan Your Visit at the center of everything.
-  Look first at the hero: the visit details sit on a friendly invitation card (times, city, length,
-  what to wear), then scroll to the "What to expect" checklist and the plain-spoken kids check-in story.
+  Haint-blue porch ceiling, trim white, redbud and porch green. Look first at the hero: the visit
+  details sit on a taped invitation card (times, city, length, what to wear), then scroll to the
+  "Before you come" notepad and the plain-spoken kids check-in story.
 -->
 <!DOCTYPE html>
 <html lang="en">
@@ -12,11 +13,11 @@
   <meta name="robots" content="noindex, nofollow">
   <title>Redbud Community Church | Rockwall, TX | Plan your visit</title>
   <meta name="description" content="Redbud Community Church is a church for families in Rockwall, TX. Sunday services at 9:00 and 10:45 AM (sample times). Free coffee, come as you are, and secure kids check-in. Plan your visit.">
-  <meta name="theme-color" content="#FBF5EA">
+  <meta name="theme-color" content="#FBFBF8">
   <script>document.documentElement.classList.add('js');</script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Fraunces:opsz,wght,SOFT@9..144,400..700,0..100&family=Nunito+Sans:wght@400;600;700;800&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Nunito+Sans:wght@400;600;700;800&family=Zilla+Slab:ital,wght@0,500;0,600;0,700;1,500&display=swap">
   <link rel="preload" as="image" href="../assets/img/family-couple-walking-sunset-01-1280.webp" imagesrcset="../assets/img/family-couple-walking-sunset-01-640.webp 426w, ../assets/img/family-couple-walking-sunset-01-1280.webp 853w, ../assets/img/family-couple-walking-sunset-01-2000.webp 1333w" imagesizes="(min-width: 960px) 34vw, 80vw">
   <link rel="stylesheet" href="styles.css">
   <script src="main.js" defer></script>
@@ -31,8 +32,11 @@
   <!-- Reusable hand-drawn shapes -->
   <svg width="0" height="0" class="sr-defs" aria-hidden="true" focusable="false">
     <defs>
-      <symbol id="i-check" viewBox="0 0 32 32">
-        <path pathLength="1" d="M5 17.5c2.4 1.6 4.6 4 6.3 6.8 3.6-7.8 8.5-14 15.4-19.6"/>
+      <symbol id="i-bloom" viewBox="0 0 16 20">
+        <ellipse pathLength="1" cx="8" cy="10" rx="4.5" ry="6.5" transform="rotate(-25 8 10)"/>
+      </symbol>
+      <symbol id="i-box" viewBox="0 0 32 32">
+        <path pathLength="1" d="M6.5 7.2c6.4-.9 12.8-1 19.3-.4.6 6.1.5 12.2-.2 18.4-6.3.7-12.6.8-18.9.3-.7-6-.8-12.1-.2-18.3"/>
       </symbol>
     </defs>
   </svg>
@@ -86,7 +90,7 @@
         </div>
 
         <div class="hero-media">
-          <figure class="frame frame-arch hero-photo">
+          <figure class="frame hero-photo">
             <img
               src="../assets/img/family-couple-walking-sunset-01-1280.webp"
               srcset="../assets/img/family-couple-walking-sunset-01-640.webp 426w, ../assets/img/family-couple-walking-sunset-01-1280.webp 853w, ../assets/img/family-couple-walking-sunset-01-2000.webp 1333w"
@@ -152,9 +156,8 @@
     <section class="section expect" id="expect" aria-labelledby="expect-title">
       <div class="container expect-grid">
         <div class="expect-intro">
-          <p class="eyebrow">Your first Sunday</p>
           <h2 id="expect-title">What to expect, from one neighbor to another</h2>
-          <p>No awkward moments, no guessing. Here's everything we'd tell you over the fence before your first visit.</p>
+          <p>Here's what we'd tell you over the fence before your first Sunday, so you can walk in knowing where to go.</p>
           <figure class="frame frame-soft expect-photo">
             <img
               src="../assets/img/coffee-cup-pastries-lobby-01-1280.webp"
@@ -164,49 +167,42 @@
               alt="A paper coffee cup and a plate of croissants on a wooden table"
               loading="lazy">
           </figure>
-          <p class="hand expect-note" aria-hidden="true">
-            <svg class="doodle note-arrow" viewBox="0 0 70 50" focusable="false">
-              <path class="d" pathLength="1" d="M66 44C46 44 22 34 10 10"/>
-              <path class="d" pathLength="1" d="M4 20c2-5 4-10 6-14 5 2 10 4 14 5"/>
-            </svg>
-            coffee's on us, before &amp; after!
-          </p>
         </div>
 
         <!-- PLACEHOLDER: arrival, parking and kids check-in details to be confirmed by the church -->
         <div class="notepad">
-          <h3 class="notepad-title hand">Before you come&hellip;</h3>
+          <h3 class="notepad-title">Before you come</h3>
           <ul class="checklist">
             <li>
-              <svg class="doodle check" aria-hidden="true" focusable="false"><use href="#i-check"/></svg>
+              <svg class="doodle box" aria-hidden="true" focusable="false"><use href="#i-box"/></svg>
               <div><strong>Parking</strong> First-time guest parking is near the main entrance, and a greeter will point the way.</div>
             </li>
             <li>
-              <svg class="doodle check" aria-hidden="true" focusable="false"><use href="#i-check"/></svg>
+              <svg class="doodle box" aria-hidden="true" focusable="false"><use href="#i-box"/></svg>
               <div><strong>Coffee</strong> Free coffee in the lobby before and after the service.</div>
             </li>
             <li>
-              <svg class="doodle check" aria-hidden="true" focusable="false"><use href="#i-check"/></svg>
+              <svg class="doodle box" aria-hidden="true" focusable="false"><use href="#i-box"/></svg>
               <div><strong>What to wear</strong> Come as you are. Jeans are normal.</div>
             </li>
             <li>
-              <svg class="doodle check" aria-hidden="true" focusable="false"><use href="#i-check"/></svg>
+              <svg class="doodle box" aria-hidden="true" focusable="false"><use href="#i-box"/></svg>
               <div><strong>How long</strong> About 70 minutes: music, a message, and time to greet people.</div>
             </li>
             <li>
-              <svg class="doodle check" aria-hidden="true" focusable="false"><use href="#i-check"/></svg>
+              <svg class="doodle box" aria-hidden="true" focusable="false"><use href="#i-box"/></svg>
               <div><strong>Kids check-in</strong> Arrive about 15 minutes early the first time so we can check your kids in.</div>
             </li>
             <li>
-              <svg class="doodle check" aria-hidden="true" focusable="false"><use href="#i-check"/></svg>
+              <svg class="doodle box" aria-hidden="true" focusable="false"><use href="#i-box"/></svg>
               <div><strong>Getting around</strong> Wheelchair-accessible entrance and seating.</div>
             </li>
             <li>
-              <svg class="doodle check" aria-hidden="true" focusable="false"><use href="#i-check"/></svg>
+              <svg class="doodle box" aria-hidden="true" focusable="false"><use href="#i-box"/></svg>
               <div><strong>Can't make it?</strong> Sermons are online every week.</div>
             </li>
           </ul>
-          <p class="notepad-sign hand">See you Sunday!</p>
+          <p class="notepad-sign">See you Sunday.</p>
         </div>
       </div>
     </section>
@@ -216,7 +212,6 @@
     <section class="section kids" id="kids" aria-labelledby="kids-title">
       <div class="container">
         <div class="section-head">
-          <p class="eyebrow">Kids &amp; students</p>
           <h2 id="kids-title">Room for your kids, too</h2>
           <p>Nursery through 5th grade on Sundays, and middle and high school students on Wednesdays. Here's exactly how check-in works.</p>
         </div>
@@ -249,12 +244,12 @@
 
           <div class="safety">
             <h3>How check-in works</h3>
-            <ol class="steps">
-              <li><strong>Matching tags.</strong> Each child gets a name tag with a matching parent pickup tag. Kids are released only to the adult holding it.</li>
-              <li><strong>Background checks.</strong> Every kids volunteer has a background check and serves on a team before working with children.</li>
-              <li><strong>Two adults, every room.</strong> At least two screened adults are in every kids room.</li>
-              <li><strong>Allergies and needs.</strong> Allergies and special needs are noted at check-in.</li>
-            </ol>
+            <ul class="steps">
+              <li><svg class="doodle bloom-bullet" aria-hidden="true" focusable="false"><use href="#i-bloom"/></svg><p><strong>Matching tags.</strong> Each child gets a name tag with a matching parent pickup tag. Kids are released only to the adult holding it.</p></li>
+              <li><svg class="doodle bloom-bullet" aria-hidden="true" focusable="false"><use href="#i-bloom"/></svg><p><strong>Background checks.</strong> Every kids volunteer has a background check and serves on a team before working with children.</p></li>
+              <li><svg class="doodle bloom-bullet" aria-hidden="true" focusable="false"><use href="#i-bloom"/></svg><p><strong>Two adults, every room.</strong> At least two screened adults are in every kids room.</p></li>
+              <li><svg class="doodle bloom-bullet" aria-hidden="true" focusable="false"><use href="#i-bloom"/></svg><p><strong>Allergies and needs.</strong> Allergies and special needs are noted at check-in.</p></li>
+            </ul>
           </div>
         </div>
 
@@ -269,8 +264,7 @@
               loading="lazy">
           </figure>
           <div class="students-copy">
-            <p class="eyebrow">Students</p>
-            <h3>Middle &amp; high school</h3>
+            <h3>Middle &amp; high school students</h3>
             <p class="students-time"><strong>Wednesdays at 6:30 PM</strong> <span class="tag">Sample</span></p>
             <p>A midweek night for students to hang out, ask real questions and grow together.</p>
           </div>
@@ -283,7 +277,6 @@
     <section class="section sermons" id="sermons" aria-labelledby="sermons-title">
       <div class="container">
         <div class="section-head">
-          <p class="eyebrow">Sermons</p>
           <h2 id="sermons-title">Catch up on Sunday</h2>
         </div>
 
@@ -299,9 +292,8 @@
                 loading="lazy">
             </div>
             <div class="sermon-body">
-              <p class="eyebrow">Latest sermon <span class="tag">Sample</span></p>
               <h3>Room at the Table</h3>
-              <p class="meta">Pastor Nathan Hollis &middot; Romans 15:7 &middot; about 35 minutes</p>
+              <p class="meta">Latest sermon <span class="tag">Sample</span><br>Pastor Nathan Hollis &middot; Romans 15:7 &middot; about 35 minutes</p>
               <blockquote class="verse">
                 <p>&ldquo;Therefore accept one another, even as Christ also accepted you, to the glory of God.&rdquo;</p>
                 <p class="verse-ref">Romans 15:7 (WEB)</p>
@@ -323,7 +315,6 @@
                 alt="An open Bible resting on a tree stump in the woods"
                 loading="lazy">
             </figure>
-            <p class="eyebrow">Current series <span class="tag">Sample</span></p>
             <h3>
               <span class="circled">Come and See
                 <svg class="doodle circle" viewBox="0 0 220 70" preserveAspectRatio="none" aria-hidden="true" focusable="false">
@@ -331,7 +322,7 @@
                 </svg>
               </span>
             </h3>
-            <p>Four weeks in the Gospel of John.</p>
+            <p>Our current series: four weeks in the Gospel of John. <span class="tag">Sample</span></p>
           </article>
         </div>
       </div>
@@ -340,44 +331,38 @@
     <!-- 5. UPCOMING EVENTS -->
     <!-- PLACEHOLDER: events and dates to be supplied by the church -->
     <section class="section events" id="events" aria-labelledby="events-title">
-      <div class="container">
+      <div class="container events-layout">
         <div class="section-head">
-          <p class="eyebrow">On the calendar</p>
           <h2 id="events-title">Upcoming events</h2>
-          <p class="margin-note hand">mark your calendar!</p>
         </div>
         <ul class="event-list">
-          <li class="event-card">
+          <li class="event">
             <p class="event-date"><span class="event-month">Dec</span> <span class="event-day">2</span><svg class="doodle date-circle" viewBox="0 0 90 76" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path class="d" pathLength="1" d="M50 6C26 4 6 18 6 38c0 22 22 34 44 32 24-2 36-18 34-36C82 14 64 4 42 8"/></svg></p>
-            <div>
+            <div class="event-body">
               <h3>Advent Family Night</h3>
-              <p class="meta">Wed, Dec 2, 2026 &middot; 6:30 PM</p>
-              <span class="tag">Sample</span>
+              <p class="meta">Wed, Dec 2, 2026 &middot; 6:30 PM <span class="tag">Sample</span></p>
             </div>
           </li>
-          <li class="event-card">
+          <li class="event">
             <p class="event-date"><span class="event-month">Dec</span> <span class="event-day">12</span><svg class="doodle date-circle" viewBox="0 0 90 76" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path class="d" pathLength="1" d="M30 8C12 14 4 30 8 46c5 18 28 26 46 20 20-7 30-26 24-44C72 6 52 0 34 6"/></svg></p>
-            <div>
+            <div class="event-body">
               <h3>Serve Saturday</h3>
-              <p>Packing food boxes for a local pantry.</p>
-              <p class="meta">Sat, Dec 12, 2026 &middot; 9:00 AM</p>
-              <span class="tag">Sample</span>
+              <p class="meta">Sat, Dec 12, 2026 &middot; 9:00 AM <span class="tag">Sample</span></p>
+              <p class="event-desc">Packing food boxes for a local pantry.</p>
             </div>
           </li>
-          <li class="event-card">
+          <li class="event">
             <p class="event-date"><span class="event-month">Dec</span> <span class="event-day">24</span><svg class="doodle date-circle" viewBox="0 0 90 76" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path class="d" pathLength="1" d="M50 6C26 4 6 18 6 38c0 22 22 34 44 32 24-2 36-18 34-36C82 14 64 4 42 8"/></svg></p>
-            <div>
+            <div class="event-body">
               <h3>Christmas Eve candlelight services</h3>
-              <p class="meta">Thu, Dec 24, 2026 &middot; 4:00 and 6:00 PM</p>
-              <span class="tag">Sample</span>
+              <p class="meta">Thu, Dec 24, 2026 &middot; 4:00 and 6:00 PM <span class="tag">Sample</span></p>
             </div>
           </li>
-          <li class="event-card">
+          <li class="event">
             <p class="event-date"><span class="event-month">Jan</span> <span class="event-day">10</span><svg class="doodle date-circle" viewBox="0 0 90 76" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path class="d" pathLength="1" d="M30 8C12 14 4 30 8 46c5 18 28 26 46 20 20-7 30-26 24-44C72 6 52 0 34 6"/></svg></p>
-            <div>
+            <div class="event-body">
               <h3>Newcomer lunch: meet the pastors</h3>
-              <p class="meta">Sun, Jan 10, 2027 &middot; after the 10:45 service</p>
-              <span class="tag">Sample</span>
+              <p class="meta">Sun, Jan 10, 2027 &middot; after the 10:45 service <span class="tag">Sample</span></p>
             </div>
           </li>
         </ul>
@@ -388,17 +373,16 @@
     <section class="section connect" id="connect" aria-labelledby="connect-title">
       <div class="container">
         <div class="section-head">
-          <p class="eyebrow">Get connected</p>
-          <h2 id="connect-title">Find your people</h2>
-          <p class="margin-note hand">there's a chair with your name on it</p>
+          <h2 id="connect-title">Small groups and serve teams</h2>
+          <p>There's a chair with your name on it.</p>
         </div>
         <div class="connect-grid">
-          <article class="connect-card taped">
-            <figure class="frame frame-soft">
+          <article class="connect-item">
+            <figure class="frame">
               <img
                 src="../assets/img/smallgroup-hands-bible-01-1280.webp"
                 srcset="../assets/img/smallgroup-hands-bible-01-640.webp 426w, ../assets/img/smallgroup-hands-bible-01-1280.webp 853w, ../assets/img/smallgroup-hands-bible-01-2000.webp 1333w"
-                sizes="(min-width: 760px) 20vw, 40vw"
+                sizes="(min-width: 1000px) 30rem, (min-width: 760px) 46vw, 90vw"
                 width="853" height="1280"
                 alt="Hands gesturing over an open Bible during a group discussion"
                 loading="lazy">
@@ -408,12 +392,12 @@
               <p>A handful of people who meet in homes, usually weekly, to talk, pray and study together. Groups meet across Rockwall, Heath, Royse City, Fate, Rowlett and Mobile City.</p>
             </div>
           </article>
-          <article class="connect-card taped connect-card--serve">
-            <figure class="frame frame-soft">
+          <article class="connect-item connect-item--serve">
+            <figure class="frame">
               <img
                 src="../assets/img/serve-packing-donations-01-640.webp"
                 srcset="../assets/img/serve-packing-donations-01-640.webp 640w, ../assets/img/serve-packing-donations-01-1280.webp 1280w"
-                sizes="(min-width: 760px) 20vw, 40vw"
+                sizes="(min-width: 760px) 60rem, 180vw"
                 width="640" height="427"
                 alt="Gloved hands packing food items into a donation box"
                 loading="lazy">
@@ -430,7 +414,7 @@
     <!-- 7 + 8. WHAT WE BELIEVE and GIVE (merged visually, order kept) -->
     <section class="section believe" id="believe" aria-labelledby="believe-title">
       <div class="container believe-grid">
-        <figure class="frame frame-arch believe-photo">
+        <figure class="frame believe-photo">
           <img
             src="../assets/img/nature-redbud-texas-bee-01-1280.webp"
             srcset="../assets/img/nature-redbud-texas-bee-01-640.webp 426w, ../assets/img/nature-redbud-texas-bee-01-1280.webp 853w, ../assets/img/nature-redbud-texas-bee-01-2000.webp 1333w"
@@ -450,8 +434,7 @@
             <ellipse class="d bloom" pathLength="1" cx="112" cy="40" rx="4.5" ry="6.5" transform="rotate(-25 112 40)"/>
             <ellipse class="d bloom" pathLength="1" cx="58" cy="138" rx="4.5" ry="6.5" transform="rotate(-30 58 138)"/>
           </svg>
-          <p class="eyebrow">What we believe</p>
-          <h2 id="believe-title">Come and see for yourself</h2>
+          <h2 id="believe-title">What we believe</h2>
           <!-- PLACEHOLDER: statement of belief to be replaced by the church -->
           <blockquote class="belief">
             <p>We're a Bible-teaching church that believes Jesus is who he said he is. Wherever you are with faith, you're welcome to come and see.</p>
@@ -460,7 +443,7 @@
           <!-- /PLACEHOLDER -->
         </div>
 
-        <section class="give-card taped" id="give" aria-labelledby="give-title">
+        <section class="give-card" id="give" aria-labelledby="give-title">
           <h2 id="give-title" class="h3">Give</h2>
           <p>Giving supports the church's ministries and local outreach. Guests are never expected to give.</p>
           <button type="button" class="btn btn-secondary" aria-describedby="give-note">Preview only</button>
@@ -474,9 +457,8 @@
     <section class="section leaders" id="leaders" aria-labelledby="leaders-title">
       <div class="container">
         <div class="section-head">
-          <p class="eyebrow">Leadership</p>
           <h2 id="leaders-title">Friendly faces you'll meet <span class="tag tag-lg">Sample names</span></h2>
-          <p class="margin-note hand">come say hi on Sunday!</p>
+          <p>Come say hi on Sunday.</p>
         </div>
         <ul class="leader-list">
           <li class="name-tag taped"><p class="name-tag-hello" aria-hidden="true">Hello, I&rsquo;m</p><p class="leader-name">Nathan Hollis</p><p class="leader-role">Senior Pastor</p></li>
@@ -617,8 +599,7 @@
   <dialog class="sermon-dialog" id="sermon-dialog" aria-labelledby="sermon-dialog-title">
     <div class="dialog-head">
       <div>
-        <p class="eyebrow">Sample video</p>
-        <h2 id="sermon-dialog-title" class="h3">Room at the Table</h2>
+        <h2 id="sermon-dialog-title" class="h3">Room at the Table <span class="tag">Sample video</span></h2>
       </div>
       <button type="button" class="dialog-close" data-sermon-close>
         <svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M5 5l10 10M15 5L5 15"/></svg>

@@ -1,7 +1,8 @@
 <!--
   PITCH NOTE, Option A "Gather"
-  Concept: a cinematic, dusk-lit homepage where a slow, warm worship loop and one huge welcoming
-  headline make a first-time visitor feel the room before they ever walk in.
+  Concept: a warm, dusk-lit homepage. A slow worship loop and one huge welcoming headline let a
+  first-time visitor feel the room before they walk in; on big screens the room sits inside a
+  Texas evening sky. Light, plain-spoken sections follow, with one ember accent and a roman serif.
   Look first: the opening screen. Sunday times, "Rockwall, TX" and "Plan your visit" sit right
   over the video, then scroll to see the plain-spoken kids check-in story and the visit form.
 -->
@@ -13,12 +14,13 @@
   <meta name="robots" content="noindex, nofollow">
   <title>Redbud Community Church | Sundays in Rockwall, TX (Design preview A)</title>
   <meta name="description" content="Design preview for a fictional church in Rockwall, TX. Sample Sunday times, what to expect, kids check-in, sermons, events and a Plan your visit form.">
-  <meta name="theme-color" content="#160c15">
+  <meta name="theme-color" content="#1C1411">
   <script>document.documentElement.classList.add('js');</script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:ital,wght@0,400..800;1,400&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400..800&family=Instrument+Serif&display=swap" rel="stylesheet">
   <link rel="preload" as="image" href="../assets/video/worship-loop-red-poster.webp">
+  <link rel="preload" as="image" href="../assets/img/hero-texas-dusk-sky-fate-01-2000.webp" media="(min-width: 1920px)">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -61,7 +63,6 @@
           </video>
           <div class="hero__grade"></div>
           <div class="hero__scrim"></div>
-          <div class="grain"></div>
         </div>
         <p class="sr-only">Background video: dark silhouettes of a crowd against a soft, warm stage glow. Stock footage.</p>
 
@@ -72,7 +73,7 @@
 
         <div class="hero__content container">
           <div class="hero__copy">
-            <p class="eyebrow eyebrow--glow">Sundays in Rockwall, TX</p>
+            <p class="eyebrow">Sundays in Rockwall, TX</p>
             <h1 class="hero__title" id="hero-title">
               <span class="line"><span>Come as</span></span>
               <span class="line"><span><em>you are.</em></span></span>
@@ -100,9 +101,9 @@
     </section>
 
     <!-- ============ WHAT TO EXPECT ============ -->
-    <section class="section section--dark expect" id="expect" aria-labelledby="expect-title">
+    <section class="section section--light expect" id="expect" aria-labelledby="expect-title">
       <div class="container expect__grid">
-        <div class="expect__media" data-reveal>
+        <div class="expect__media">
           <figure class="frame frame--tall">
             <img src="../assets/img/worship-hands-silhouette-01-1280.webp"
                  srcset="../assets/img/worship-hands-silhouette-01-640.webp 640w, ../assets/img/worship-hands-silhouette-01-1280.webp 1280w, ../assets/img/worship-hands-silhouette-01-2000.webp 2000w"
@@ -120,40 +121,35 @@
         </div>
 
         <div class="expect__body">
-          <p class="eyebrow">Your first Sunday</p>
-          <h2 class="display-2" id="expect-title">No guesswork. <em>Here's how the morning goes.</em></h2>
+          <h2 class="display-2" id="expect-title">Your first Sunday, start to finish.</h2>
+          <p class="expect__intro">No guesswork. Here's how the morning goes.</p>
           <!-- PLACEHOLDER: visit details, confirm with the church -->
-          <ol class="steps" data-stagger>
+          <ol class="steps">
             <li class="step">
-              <span class="step__num" aria-hidden="true">01</span>
               <div>
                 <h3 class="step__title">Park up front</h3>
                 <p>First-time guest parking is near the main entrance, and a greeter will point the way.</p>
               </div>
             </li>
             <li class="step">
-              <span class="step__num" aria-hidden="true">02</span>
               <div>
                 <h3 class="step__title">Grab a coffee</h3>
                 <p>Free coffee in the lobby, before and after the service.</p>
               </div>
             </li>
             <li class="step">
-              <span class="step__num" aria-hidden="true">03</span>
               <div>
                 <h3 class="step__title">Wear whatever</h3>
                 <p>Come as you are. Jeans are normal.</p>
               </div>
             </li>
             <li class="step">
-              <span class="step__num" aria-hidden="true">04</span>
               <div>
                 <h3 class="step__title">About 70 minutes</h3>
                 <p>Music, a message, and time to greet people. The entrance and seating are wheelchair accessible.</p>
               </div>
             </li>
             <li class="step">
-              <span class="step__num" aria-hidden="true">05</span>
               <div>
                 <h3 class="step__title">Check kids in</h3>
                 <p>Arrive about 15 minutes early the first time so we can get your kids checked in.</p>
@@ -165,18 +161,15 @@
     </section>
 
     <!-- ============ KIDS AND STUDENTS ============ -->
-    <section class="section section--light kids" id="kids" aria-labelledby="kids-title">
+    <section class="section section--light section--pale kids" id="kids" aria-labelledby="kids-title">
       <div class="container">
         <div class="kids__head">
-          <div>
-            <p class="eyebrow eyebrow--deep">Kids and students</p>
-            <h2 class="display-2" id="kids-title">Your kids, known by name <em>and cared for well.</em></h2>
-          </div>
+          <h2 class="display-2" id="kids-title">Your kids, known by name and cared for well.</h2>
           <p class="kids__intro">Kids ministry runs from nursery through 5th grade during both services. Here's exactly how check-in and pickup work, so you know before you arrive.</p>
         </div>
 
         <!-- PLACEHOLDER: age groups, confirm with the church -->
-        <ul class="ages" data-stagger aria-label="Age groups">
+        <ul class="ages" aria-label="Age groups">
           <li class="age">
             <h3 class="age__name">Nursery</h3>
             <p class="age__range">Birth to 2</p>
@@ -192,7 +185,7 @@
         </ul>
 
         <div class="kids__grid">
-          <figure class="frame frame--wide kids__photo" data-reveal>
+          <figure class="frame frame--wide kids__photo">
             <img src="../assets/img/kids-art-supplies-table-01-1280.webp"
                  srcset="../assets/img/kids-art-supplies-table-01-640.webp 426w, ../assets/img/kids-art-supplies-table-01-1280.webp 853w, ../assets/img/kids-art-supplies-table-01-2000.webp 1333w"
                  sizes="(min-width: 1024px) 45vw, 92vw"
@@ -203,7 +196,7 @@
           <div class="safety">
             <h3 class="safety__title">How check-in works</h3>
             <!-- PLACEHOLDER: kids safety practices, confirm with the church -->
-            <ul class="safety__list" data-stagger>
+            <ul class="safety__list">
               <li>
                 <strong>Matching pickup tags.</strong>
                 Each child gets a name tag with a matching parent pickup tag. Kids are released only to the adult holding it.
@@ -224,7 +217,7 @@
           </div>
         </div>
 
-        <div class="students" data-reveal>
+        <div class="students">
           <figure class="frame students__photo">
             <img src="../assets/img/students-acoustic-guitars-chairs-01-640.webp"
                  srcset="../assets/img/students-acoustic-guitars-chairs-01-640.webp 426w, ../assets/img/students-acoustic-guitars-chairs-01-1280.webp 853w"
@@ -233,8 +226,7 @@
                  alt="Two acoustic guitars on stands beside tall stools in a casual music room">
           </figure>
           <div class="students__body">
-            <p class="eyebrow">Students, middle and high school</p>
-            <h3 class="students__title">Wednesdays at 6:30 PM <span class="tag tag--light">Sample</span></h3>
+            <h3 class="students__title">Middle and high school, Wednesdays at 6:30 PM <span class="tag tag--light">Sample</span></h3>
             <!-- PLACEHOLDER: student ministry night and time -->
             <p>A midweek night for middle and high schoolers with Pastor Jordan Pruitt and the student team.</p>
           </div>
@@ -250,11 +242,10 @@
              sizes="100vw" width="1280" height="807" loading="lazy" decoding="async" alt="">
       </div>
       <div class="container sermon__inner">
-        <p class="eyebrow eyebrow--glow">Current series <span class="tag">Sample</span></p>
         <!-- PLACEHOLDER: sermon series title and description -->
         <p class="series-title" aria-hidden="true">Come <em>and</em> See</p>
         <h2 class="sr-only" id="watch-title">Latest sermon and current series: Come and See</h2>
-        <p class="series-sub">Four weeks in the Gospel of John.</p>
+        <p class="series-sub">The current series: four weeks in the Gospel of John. <span class="tag">Sample</span></p>
 
         <div class="sermon-card">
           <div class="sermon-card__meta">
@@ -288,15 +279,14 @@
     </dialog>
 
     <!-- ============ EVENTS ============ -->
-    <section class="section section--light events" id="events" aria-labelledby="events-title">
+    <section class="section section--light section--pale events" id="events" aria-labelledby="events-title">
       <div class="container events__grid">
         <div class="events__head">
-          <p class="eyebrow eyebrow--deep">Upcoming</p>
-          <h2 class="display-2" id="events-title">Mark the <em>calendar.</em></h2>
+          <h2 class="display-2" id="events-title">Mark the calendar.</h2>
           <p class="events__intro">A few things coming up this season. Everyone's welcome, first-timers included.</p>
         </div>
         <!-- PLACEHOLDER: events and dates, confirm with the church -->
-        <ol class="event-list" data-stagger>
+        <ol class="event-list">
           <li class="event">
             <p class="event__date"><span class="event__mon">Dec</span><span class="event__day">2</span></p>
             <div class="event__body">
@@ -334,13 +324,13 @@
     </section>
 
     <!-- ============ GET CONNECTED ============ -->
-    <section class="section section--dark connect" id="connect" aria-labelledby="connect-title">
+    <section class="section section--light connect" id="connect" aria-labelledby="connect-title">
       <div class="container">
         <div class="connect__head">
-          <p class="eyebrow">Get connected</p>
-          <h2 class="display-2" id="connect-title">Sunday is the start. <em>Here's where it gets personal.</em></h2>
+          <h2 class="display-2" id="connect-title">Small groups and serve teams.</h2>
+          <p class="connect__intro">Sunday is the start. Here are two ways to get to know people beyond the service.</p>
         </div>
-        <div class="connect__grid" data-stagger>
+        <div class="connect__grid">
           <article class="tile">
             <img class="tile__img" src="../assets/img/smallgroup-hands-dinner-table-01-1280.webp"
                  srcset="../assets/img/smallgroup-hands-dinner-table-01-640.webp 426w, ../assets/img/smallgroup-hands-dinner-table-01-1280.webp 853w, ../assets/img/smallgroup-hands-dinner-table-01-2000.webp 1333w"
@@ -370,18 +360,12 @@
     </section>
 
     <!-- ============ WHAT WE BELIEVE ============ -->
-    <section class="section band believe" id="about" aria-labelledby="believe-title">
-      <div class="band__media" aria-hidden="true">
-        <img src="../assets/img/hero-texas-dusk-sky-fate-01-1280.webp"
-             srcset="../assets/img/hero-texas-dusk-sky-fate-01-640.webp 640w, ../assets/img/hero-texas-dusk-sky-fate-01-1280.webp 1280w, ../assets/img/hero-texas-dusk-sky-fate-01-2000.webp 2000w"
-             sizes="100vw" width="1280" height="960" loading="lazy" decoding="async" alt="">
-      </div>
+    <section class="section section--light section--deep believe" id="about" aria-labelledby="believe-title">
       <div class="container believe__inner">
-        <p class="eyebrow eyebrow--glow">What we believe</p>
-        <h2 class="sr-only" id="believe-title">What we believe</h2>
+        <h2 class="believe__title" id="believe-title">What we believe</h2>
         <!-- PLACEHOLDER -->
         <blockquote class="believe__statement">
-          <p>We're a Bible-teaching church that believes Jesus is who he said he is. Wherever you are with faith, you're welcome to <em>come and see.</em></p>
+          <p>We're a Bible-teaching church that believes Jesus is who he said he is. Wherever you are with faith, you're welcome to come and see.</p>
         </blockquote>
         <p class="placeholder-label">Placeholder statement for the church to replace</p>
         <!-- /PLACEHOLDER -->
@@ -396,7 +380,7 @@
     </section>
 
     <!-- ============ GIVE + LEADERSHIP ============ -->
-    <section class="section section--light people" aria-labelledby="give-title">
+    <section class="section section--light section--pale people" aria-labelledby="give-title">
       <div class="container people__grid">
         <div class="give" id="give">
           <figure class="frame give__photo">
@@ -406,17 +390,15 @@
                  width="1280" height="862" loading="lazy" decoding="async"
                  alt="Close-up of pink redbud blossoms covered in raindrops">
           </figure>
-          <p class="eyebrow eyebrow--deep">Give</p>
-          <h2 class="display-3" id="give-title">Generosity, <em>no pressure.</em></h2>
+          <h2 class="display-3" id="give-title">Giving, with no pressure.</h2>
           <p class="give__line">Giving supports the church's ministries and local outreach. Guests are never expected to give.</p>
           <button class="btn btn--outline" type="button">Preview only</button>
         </div>
 
         <section class="leaders" aria-labelledby="leaders-title">
-          <p class="eyebrow eyebrow--deep">Leadership</p>
-          <h2 class="display-3" id="leaders-title">The people <em>you'll meet.</em></h2>
+          <h2 class="display-3" id="leaders-title">The people you'll meet.</h2>
           <!-- PLACEHOLDER: leadership names and roles -->
-          <ul class="leader-list" data-stagger>
+          <ul class="leader-list">
             <li><span class="leader__name">Nathan Hollis</span><span class="leader__role">Senior Pastor</span></li>
             <li><span class="leader__name">Megan Castillo</span><span class="leader__role">Family &amp; Kids Pastor</span></li>
             <li><span class="leader__name">Jordan Pruitt</span><span class="leader__role">Students Pastor</span></li>
@@ -436,8 +418,7 @@
       </div>
       <div class="container visit__grid">
         <div class="visit__intro">
-          <p class="eyebrow eyebrow--glow">Plan your visit</p>
-          <h2 class="display-1" id="visit-title">We'll save you <em>a seat.</em></h2>
+          <h2 class="display-1" id="visit-title">We'll save you a seat.</h2>
           <p class="visit__lede">Tell us you're coming and we'll meet you at the welcome desk. <span class="tag">Sample</span></p>
 
           <div class="map-box" role="img" aria-label="Map placeholder: Rockwall, TX">
